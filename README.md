@@ -4,6 +4,11 @@ Thinking about a PhD because you want to be a professor? Look up your field firs
 
 Across all fields, about 7 in 100 new US PhDs have a tenure-track job lined up when they graduate. The numbers vary widely by field.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="chart-dark.svg">
+  <img src="chart-light.svg" alt="Stacked bars showing where new PhDs go in 23 fields. Tenure-track jobs range from about 1 in 100 in neuroscience and physics to 53 in 100 in business. The full numbers are in FIELDS.md.">
+</picture>
+
 ## Where new PhDs go
 
 Out of every 100 new PhDs in 2025 who reported their plans:
@@ -67,3 +72,7 @@ NSF doesn't publish job outcomes for individual languages. This table compares n
 ## Rebuild
 
 Run `uv run build.py`. It downloads the NSF and IPEDS files and regenerates every table here. MLA figures are typed by hand from its PDFs into `data/mla_tenure_track_ads.csv`.
+
+## License
+
+The code is under the [MIT License](LICENSE). The data comes from the sources above.

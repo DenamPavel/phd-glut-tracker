@@ -4,7 +4,7 @@
 # ///
 """Rebuild the tracker: uv run build.py
 
-Writes data/fields.csv, data/languages.csv, FIELDS.md, and the generated tables in README.md.
+Writes data/fields.csv, data/languages.csv, FIELDS.md, the charts, and the generated tables in README.md.
 Sources: NSF Survey of Earned Doctorates Tables 9-1 to 9-16 (2023-2025), IPEDS completions
 (2021-22 to 2023-24), and MLA Job List counts typed into data/mla_tenure_track_ads.csv.
 """
@@ -12,6 +12,7 @@ import csv, io, pathlib, re, urllib.request, warnings, zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import openpyxl
+import chart
 
 warnings.filterwarnings("ignore")
 HERE = pathlib.Path(__file__).parent
@@ -133,4 +134,5 @@ for tag, body in {"fields": field_table(sorted([spec[w] for w in want] + [allf],
 (HERE / "FIELDS.md").write_text("# Every field\n\nOut of every 100 new PhDs in 2025 who reported their plans. See the [README](README.md) for what this can and can't tell you.\n\n"
     "## Specific fields\n\n" + field_table([r for r in fields if r["level"] == "specific"]) +
     "\n\n## Broad groups\n\n" + field_table([r for r in fields if r["level"] == "broad"]) + "\n\nNSF withholds some figures to protect privacy. Rows may not add to 100 because of rounding and a small \"other plans\" group.\n")
+chart.draw()
 print(len(fields), "fields;", len(langs), "language groups")

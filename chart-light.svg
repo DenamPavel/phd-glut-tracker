@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 808" width="900" height="808" role="img" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Where new PhDs go, by field</title>
+<rect width="900" height="808" fill="#ffffff"/>
+<text x="28" y="42" font-size="23" fill="#191919" font-weight="600">In most fields, few new PhDs have a tenure-track job lined up</text>
+<text x="28" y="67" font-size="15" fill="#666666" >Out of every 100 new US PhDs in 2025 who reported their plans</text>
+<rect x="28" y="91" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="46" y="102" font-size="14" fill="#191919" >Tenure-track job</text>
+<rect x="189.2" y="91" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="207.2" y="102" font-size="14" fill="#191919" >Postdoc</text>
+<rect x="285.6" y="91" width="12" height="12" rx="2" fill="#00b894"/>
+<text x="303.6" y="102" font-size="14" fill="#191919" >Other job</text>
+<rect x="396.40000000000003" y="91" width="12" height="12" rx="2" fill="#f2a600"/>
+<text x="414.40000000000003" y="102" font-size="14" fill="#191919" >Still looking</text>
+<rect x="536.0" y="91" width="12" height="12" rx="2" fill="#c4c4c4"/>
+<text x="554.0" y="102" font-size="14" fill="#191919" >Other plans</text>
+<text x="250" y="130" font-size="12" fill="#666666" text-anchor="end">Tenure-track</text>
+<text x="28" y="155" font-size="14" fill="#191919" >Business (excl. management)</text>
+<text x="250" y="155" font-size="14" fill="#191919" text-anchor="end" font-weight="700">53</text>
+<rect x="262.0" y="142" width="319.5" height="16" fill="#257de0"/>
+<rect x="583.5" y="142" width="28.5" height="16" fill="#f47230"/>
+<rect x="614.0" y="142" width="147.4" height="16" fill="#00b894"/>
+<rect x="763.4" y="142" width="93.8" height="16" fill="#f2a600"/>
+<rect x="859.2" y="142" width="10.8" height="16" fill="#c4c4c4"/>
+<text x="28" y="180" font-size="14" fill="#191919" >Economics</text>
+<text x="250" y="180" font-size="14" fill="#191919" text-anchor="end" font-weight="700">21</text>
+<rect x="262.0" y="167" width="128.5" height="16" fill="#257de0"/>
+<rect x="392.5" y="167" width="115.1" height="16" fill="#f47230"/>
+<rect x="509.7" y="167" width="238.3" height="16" fill="#00b894"/>
+<rect x="750.0" y="167" width="110.8" height="16" fill="#f2a600"/>
+<rect x="862.9" y="167" width="7.2" height="16" fill="#c4c4c4"/>
+<text x="28" y="205" font-size="14" fill="#191919" >Sociology and demography</text>
+<text x="250" y="205" font-size="14" fill="#191919" text-anchor="end" font-weight="700">17</text>
+<rect x="262.0" y="192" width="103.5" height="16" fill="#257de0"/>
+<rect x="367.5" y="192" width="135.9" height="16" fill="#f47230"/>
+<rect x="505.4" y="192" width="202.4" height="16" fill="#00b894"/>
+<rect x="709.7" y="192" width="140.1" height="16" fill="#f2a600"/>
+<rect x="851.9" y="192" width="18.1" height="16" fill="#c4c4c4"/>
+<text x="28" y="230" font-size="14" fill="#191919" >Political science</text>
+<text x="250" y="230" font-size="14" fill="#191919" text-anchor="end" font-weight="700">17</text>
+<rect x="262.0" y="217" width="99.3" height="16" fill="#257de0"/>
+<rect x="363.3" y="217" width="174.9" height="16" fill="#f47230"/>
+<rect x="540.2" y="217" width="167.0" height="16" fill="#00b894"/>
+<rect x="709.1" y="217" width="143.8" height="16" fill="#f2a600"/>
+<rect x="854.9" y="217" width="15.1" height="16" fill="#c4c4c4"/>
+<text x="28" y="255" font-size="14" fill="#191919" >Nursing</text>
+<text x="250" y="255" font-size="14" fill="#191919" text-anchor="end" font-weight="700">13</text>
+<rect x="262.0" y="242" width="77.9" height="16" fill="#257de0"/>
+<rect x="341.9" y="242" width="82.2" height="16" fill="#f47230"/>
+<rect x="426.1" y="242" width="274.9" height="16" fill="#00b894"/>
+<rect x="703.0" y="242" width="144.4" height="16" fill="#f2a600"/>
+<rect x="849.4" y="242" width="20.6" height="16" fill="#c4c4c4"/>
+<text x="28" y="280" font-size="14" fill="#191919" >English</text>
+<text x="250" y="280" font-size="14" fill="#191919" text-anchor="end" font-weight="700">13</text>
+<rect x="262.0" y="267" width="75.5" height="16" fill="#257de0"/>
+<rect x="339.5" y="267" width="61.4" height="16" fill="#f47230"/>
+<rect x="402.9" y="267" width="227.4" height="16" fill="#00b894"/>
+<rect x="632.3" y="267" width="212.7" height="16" fill="#f2a600"/>
+<rect x="847.0" y="267" width="23.0" height="16" fill="#c4c4c4"/>
+<text x="28" y="305" font-size="14" fill="#191919" >Languages and linguistics</text>
+<text x="250" y="305" font-size="14" fill="#191919" text-anchor="end" font-weight="700">10</text>
+<rect x="262.0" y="292" width="59.0" height="16" fill="#257de0"/>
+<rect x="323.0" y="292" width="70.6" height="16" fill="#f47230"/>
+<rect x="395.6" y="292" width="204.8" height="16" fill="#00b894"/>
+<rect x="602.4" y="292" width="238.3" height="16" fill="#f2a600"/>
+<rect x="842.7" y="292" width="27.3" height="16" fill="#c4c4c4"/>
+<text x="28" y="330" font-size="14" fill="#191919" >Philosophy and religion</text>
+<text x="250" y="330" font-size="14" fill="#191919" text-anchor="end" font-weight="700">10</text>
+<rect x="262.0" y="317" width="57.2" height="16" fill="#257de0"/>
+<rect x="321.2" y="317" width="129.8" height="16" fill="#f47230"/>
+<rect x="452.9" y="317" width="182.8" height="16" fill="#00b894"/>
+<rect x="637.8" y="317" width="204.2" height="16" fill="#f2a600"/>
+<rect x="843.9" y="317" width="26.1" height="16" fill="#c4c4c4"/>
+<text x="28" y="355" font-size="14" fill="#191919" >Education research</text>
+<text x="250" y="355" font-size="14" fill="#191919" text-anchor="end" font-weight="700">10</text>
+<rect x="262.0" y="342" width="56.0" height="16" fill="#257de0"/>
+<rect x="319.9" y="342" width="39.5" height="16" fill="#f47230"/>
+<rect x="361.4" y="342" width="329.8" height="16" fill="#00b894"/>
+<rect x="693.3" y="342" width="157.8" height="16" fill="#f2a600"/>
+<rect x="853.1" y="342" width="16.9" height="16" fill="#c4c4c4"/>
+<text x="28" y="380" font-size="14" fill="#191919" >Computer science</text>
+<text x="250" y="380" font-size="14" fill="#191919" text-anchor="end" font-weight="700">9</text>
+<rect x="262.0" y="367" width="53.5" height="16" fill="#257de0"/>
+<rect x="317.5" y="367" width="101.1" height="16" fill="#f47230"/>
+<rect x="420.6" y="367" width="292.6" height="16" fill="#00b894"/>
+<rect x="715.2" y="367" width="142.6" height="16" fill="#f2a600"/>
+<rect x="859.8" y="367" width="10.2" height="16" fill="#c4c4c4"/>
+<text x="28" y="405" font-size="14" fill="#191919" >History</text>
+<text x="250" y="405" font-size="14" fill="#191919" text-anchor="end" font-weight="700">9</text>
+<rect x="262.0" y="392" width="51.1" height="16" fill="#257de0"/>
+<rect x="315.1" y="392" width="131.6" height="16" fill="#f47230"/>
+<rect x="448.7" y="392" width="206.6" height="16" fill="#00b894"/>
+<rect x="657.3" y="392" width="192.0" height="16" fill="#f2a600"/>
+<rect x="851.3" y="392" width="18.7" height="16" fill="#c4c4c4"/>
+<text x="28" y="430" font-size="14" fill="#191919" >Anthropology</text>
+<text x="250" y="430" font-size="14" fill="#191919" text-anchor="end" font-weight="700">8</text>
+<rect x="262.0" y="417" width="49.9" height="16" fill="#257de0"/>
+<rect x="313.9" y="417" width="177.9" height="16" fill="#f47230"/>
+<rect x="493.8" y="417" width="143.2" height="16" fill="#00b894"/>
+<rect x="639.0" y="417" width="210.9" height="16" fill="#f2a600"/>
+<rect x="851.9" y="417" width="18.1" height="16" fill="#c4c4c4"/>
+<text x="28" y="455" font-size="14" fill="#191919" >Statistics</text>
+<text x="250" y="455" font-size="14" fill="#191919" text-anchor="end" font-weight="700">8</text>
+<rect x="262.0" y="442" width="45.0" height="16" fill="#257de0"/>
+<rect x="309.0" y="442" width="135.9" height="16" fill="#f47230"/>
+<rect x="446.8" y="442" width="266.4" height="16" fill="#00b894"/>
+<rect x="715.2" y="442" width="148.1" height="16" fill="#f2a600"/>
+<rect x="865.3" y="442" width="4.7" height="16" fill="#c4c4c4"/>
+<text x="28" y="480" font-size="14" fill="#191919" >Experimental psychology</text>
+<text x="250" y="480" font-size="14" fill="#191919" text-anchor="end" font-weight="700">8</text>
+<rect x="262.0" y="467" width="43.8" height="16" fill="#257de0"/>
+<rect x="307.8" y="467" width="165.1" height="16" fill="#f47230"/>
+<rect x="474.9" y="467" width="174.3" height="16" fill="#00b894"/>
+<rect x="651.2" y="467" width="209.1" height="16" fill="#f2a600"/>
+<rect x="862.2" y="467" width="7.8" height="16" fill="#c4c4c4"/>
+<text x="28" y="505" font-size="14" fill="#191919" font-weight="700">All fields</text>
+<text x="250" y="505" font-size="14" fill="#191919" text-anchor="end" font-weight="700">7</text>
+<rect x="262.0" y="492" width="40.7" height="16" fill="#257de0"/>
+<rect x="304.7" y="492" width="162.7" height="16" fill="#f47230"/>
+<rect x="469.4" y="492" width="199.9" height="16" fill="#00b894"/>
+<rect x="671.3" y="492" width="179.2" height="16" fill="#f2a600"/>
+<rect x="852.5" y="492" width="17.5" height="16" fill="#c4c4c4"/>
+<text x="28" y="530" font-size="14" fill="#191919" >Electrical engineering</text>
+<text x="250" y="530" font-size="14" fill="#191919" text-anchor="end" font-weight="700">4</text>
+<rect x="262.0" y="517" width="23.0" height="16" fill="#257de0"/>
+<rect x="287.0" y="517" width="99.3" height="16" fill="#f47230"/>
+<rect x="388.3" y="517" width="312.2" height="16" fill="#00b894"/>
+<rect x="702.4" y="517" width="154.2" height="16" fill="#f2a600"/>
+<rect x="858.6" y="517" width="11.4" height="16" fill="#c4c4c4"/>
+<text x="28" y="555" font-size="14" fill="#191919" >Public health</text>
+<text x="250" y="555" font-size="14" fill="#191919" text-anchor="end" font-weight="700">4</text>
+<rect x="262.0" y="542" width="21.2" height="16" fill="#257de0"/>
+<rect x="285.2" y="542" width="171.8" height="16" fill="#f47230"/>
+<rect x="459.0" y="542" width="210.9" height="16" fill="#00b894"/>
+<rect x="671.9" y="542" width="174.3" height="16" fill="#f2a600"/>
+<rect x="848.2" y="542" width="21.8" height="16" fill="#c4c4c4"/>
+<text x="28" y="580" font-size="14" fill="#191919" >Mathematics</text>
+<text x="250" y="580" font-size="14" fill="#191919" text-anchor="end" font-weight="700">4</text>
+<rect x="262.0" y="567" width="20.6" height="16" fill="#257de0"/>
+<rect x="284.6" y="567" width="251.1" height="16" fill="#f47230"/>
+<rect x="537.7" y="567" width="133.4" height="16" fill="#00b894"/>
+<rect x="673.1" y="567" width="186.5" height="16" fill="#f2a600"/>
+<rect x="861.6" y="567" width="8.4" height="16" fill="#c4c4c4"/>
+<text x="28" y="605" font-size="14" fill="#191919" >Mechanical engineering</text>
+<text x="250" y="605" font-size="14" fill="#191919" text-anchor="end" font-weight="700">3</text>
+<rect x="262.0" y="592" width="15.7" height="16" fill="#257de0"/>
+<rect x="279.7" y="592" width="152.3" height="16" fill="#f47230"/>
+<rect x="434.0" y="592" width="217.6" height="16" fill="#00b894"/>
+<rect x="653.6" y="592" width="207.8" height="16" fill="#f2a600"/>
+<rect x="863.5" y="592" width="6.5" height="16" fill="#c4c4c4"/>
+<text x="28" y="630" font-size="14" fill="#191919" >Clinical psychology</text>
+<text x="250" y="630" font-size="14" fill="#191919" text-anchor="end" font-weight="700">2</text>
+<rect x="262.0" y="617" width="9.6" height="16" fill="#257de0"/>
+<rect x="273.6" y="617" width="453.7" height="16" fill="#f47230"/>
+<rect x="729.3" y="617" width="82.8" height="16" fill="#00b894"/>
+<rect x="814.0" y="617" width="44.4" height="16" fill="#f2a600"/>
+<rect x="860.4" y="617" width="9.6" height="16" fill="#c4c4c4"/>
+<text x="28" y="655" font-size="14" fill="#191919" >Ecology and epidemiology</text>
+<text x="250" y="655" font-size="14" fill="#191919" text-anchor="end" font-weight="700">2</text>
+<rect x="262.0" y="642" width="7.8" height="16" fill="#257de0"/>
+<rect x="271.8" y="642" width="273.1" height="16" fill="#f47230"/>
+<rect x="546.9" y="642" width="125.5" height="16" fill="#00b894"/>
+<rect x="674.4" y="642" width="179.8" height="16" fill="#f2a600"/>
+<rect x="856.1" y="642" width="13.9" height="16" fill="#c4c4c4"/>
+<text x="28" y="680" font-size="14" fill="#191919" >Physics</text>
+<text x="250" y="680" font-size="14" fill="#191919" text-anchor="end" font-weight="700">1</text>
+<rect x="262.0" y="667" width="5.9" height="16" fill="#257de0"/>
+<rect x="269.9" y="667" width="247.5" height="16" fill="#f47230"/>
+<rect x="519.4" y="667" width="145.0" height="16" fill="#00b894"/>
+<rect x="666.4" y="667" width="191.4" height="16" fill="#f2a600"/>
+<rect x="859.8" y="667" width="10.2" height="16" fill="#c4c4c4"/>
+<text x="28" y="705" font-size="14" fill="#191919" >Microbiology</text>
+<text x="250" y="705" font-size="14" fill="#191919" text-anchor="end" font-weight="700">1</text>
+<rect x="262.0" y="692" width="2.9" height="16" fill="#257de0"/>
+<rect x="266.9" y="692" width="241.4" height="16" fill="#f47230"/>
+<rect x="510.3" y="692" width="78.5" height="16" fill="#00b894"/>
+<rect x="590.8" y="692" width="226.1" height="16" fill="#f2a600"/>
+<rect x="818.9" y="692" width="51.1" height="16" fill="#c4c4c4"/>
+<text x="28" y="730" font-size="14" fill="#191919" >Neuroscience</text>
+<text x="250" y="730" font-size="14" fill="#191919" text-anchor="end" font-weight="700">1</text>
+<rect x="262.0" y="717" width="1.7" height="16" fill="#257de0"/>
+<rect x="265.7" y="717" width="279.2" height="16" fill="#f47230"/>
+<rect x="546.9" y="717" width="79.7" height="16" fill="#00b894"/>
+<rect x="628.6" y="717" width="182.8" height="16" fill="#f2a600"/>
+<rect x="813.4" y="717" width="56.6" height="16" fill="#c4c4c4"/>
+<text x="28" y="762" font-size="13" fill="#666666" >In the sciences a postdoc often comes first, so a low number here is not the lifetime odds of a faculty job.</text>
+<text x="28" y="783" font-size="13" fill="#666666" >Selected fields. Source: NSF Survey of Earned Doctorates, 2025.</text>
+</svg>
